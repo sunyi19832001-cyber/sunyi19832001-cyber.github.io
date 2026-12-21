@@ -41,19 +41,28 @@
   .contact a{color:#ffd9a8;font-weight:600}
   .contact p{margin:4px 0}
   footer{margin-top:40px;text-align:center;color:var(--muted);font-size:13.5px}
+  .langbar{position:absolute;top:18px;right:20px;display:flex;gap:6px}
+  .langbar button{background:rgba(255,255,255,.08);border:1px solid rgba(168,213,196,.6);color:#cfe3d8;border-radius:999px;padding:4px 14px;font-size:13px;cursor:pointer}
+  .langbar button.on{background:#eef5f1;color:#155049;font-weight:700}
+  .hero{position:relative}
+  [data-lang="zh"]{display:none}
+  body.zh [data-lang="zh"]{display:block}
+  body.zh [data-lang="en"]{display:none}
   @media(max-width:600px){.hero h1{font-size:38px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
 <header class="hero">
+  <div class="langbar"><button id="btn-en" class="on" onclick="setLang('en')">EN</button><button id="btn-zh" onclick="setLang('zh')">中文</button></div>
   <div class="avatar">YS</div>
   <div class="kicker">Chinese Medicine · Rehabilitation · Medical Writing</div>
   <h1>Yi Sun, PhD</h1>
-  <p class="sub">Chinese Medicine &amp; Rehabilitation Physician | Medical Writer</p>
+  <p class="sub" data-lang="en">Chinese Medicine &amp; Rehabilitation Physician | Medical Writer</p>
+  <p class="sub" data-lang="zh">中医与康复医师 ｜ 医学写作者</p>
   <div class="rule"></div>
 </header>
 
-<div class="wrap">
+<div class="wrap" data-lang="en">
   <p class="lead">I am a chief physician of Traditional Chinese Medicine in Yuyao, Zhejiang, China,
   where I lead an integrative rehabilitation department. For nearly twenty years my clinical work
   has focused on conservative care of spinal disorders, neck, shoulder, back and leg pain,
@@ -126,5 +135,76 @@
 
   <footer>Yi Sun · Yuyao, Zhejiang, China · 孙益医生</footer>
 </div>
+
+<div class="wrap" data-lang="zh">
+  <p class="lead">孙益，中医博士、主任中医师，余姚市中医医院综合康复病区主任。从事中西医结合骨伤康复近二十年，专长脊柱疾病保守治疗与术后功能康复、颈肩腰腿痛、膝骨关节炎、老年骨质疏松与痛风。</p>
+  <p>同时从事医学科普与医学写作：公众号与今日头条近乎日更，也为海外诊所与出版机构撰写英文患者教育内容，讲究通俗、准确、有据。</p>
+
+  <div class="stats">
+    <div class="stat"><b>近20年</b><span>临床经验</span></div>
+    <div class="stat"><b>21万+</b><span>科普读者关注</span></div>
+    <div class="stat"><b>日更</b><span>医学科普写作</span></div>
+  </div>
+
+  <h2>临床专长</h2>
+  <div class="tags">
+    <span class="tag">脊柱疾病保守治疗</span>
+    <span class="tag">颈肩腰腿痛</span>
+    <span class="tag">膝骨关节炎</span>
+    <span class="tag">痛风与高尿酸血症</span>
+    <span class="tag">骨质疏松</span>
+    <span class="tag">慢性疼痛</span>
+    <span class="tag">术后功能康复</span>
+  </div>
+
+  <h2>写作与内容服务</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>患者教育单页</h3>
+      <p>一页纸讲清患者最常问的问题：痛风发作、冻结肩、膝骨关节炎、久坐颈痛、运动损伤。通俗易懂，经临床医生审定。</p>
+    </div>
+    <div class="card">
+      <h3>诊所内容后端</h3>
+      <p>为有患者、没时间写内容的诊所提供稳定的文章、简报与短视频脚本，成稿先经您审定再发布。</p>
+    </div>
+    <div class="card wide">
+      <h3>医学写作与审稿</h3>
+      <p>医学科普撰写与中医药内容专家审稿，每条主张核对出处后再交付。</p>
+    </div>
+  </div>
+
+  <h2>开源项目</h2>
+  <div class="grid">
+    <div class="card">
+      <h3><a href="https://github.com/sunyi19832001-cyber/sunyi-agent-skills">sunyi-agent-skills</a></h3>
+      <p>提炼自日常临床与写作工作流的 Agent 技能集：发文、医案、核实与记忆整理。</p>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/sunyi19832001-cyber/TCM-Clinical-Research-Skills">TCM-Clinical-Research-Skills</a></h3>
+      <p>中医临床研究相关工具与技能。</p>
+    </div>
+  </div>
+
+  <h2>资历</h2>
+  <p>浙江中医药大学中医骨伤科学博士；主任中医师，浙江省中青年临床名中医传承工作室负责人，第六批全国中医临床优秀人才研修项目培养对象。ORCID：<a href="https://orcid.org/0000-0001-7132-3526">0000-0001-7132-3526</a>。</p>
+
+  <div class="contact">
+    <h2>联系</h2>
+    <p><a href="mailto:sunyi19832001@gmail.com">sunyi19832001@gmail.com</a></p>
+    <p><a href="https://github.com/sunyi19832001-cyber">github.com/sunyi19832001-cyber</a></p>
+  </div>
+
+  <footer>孙益 · 浙江余姚 · 孙益医生</footer>
+</div>
+<script>
+function setLang(l){
+  document.body.classList.toggle('zh', l==='zh');
+  document.getElementById('btn-en').classList.toggle('on', l==='en');
+  document.getElementById('btn-zh').classList.toggle('on', l==='zh');
+  document.documentElement.lang = l==='zh' ? 'zh-CN' : 'en';
+  try{localStorage.setItem('lang',l)}catch(e){}
+}
+try{var saved=localStorage.getItem('lang'); if(saved) setLang(saved);}catch(e){}
+</script>
 </body>
 </html>
