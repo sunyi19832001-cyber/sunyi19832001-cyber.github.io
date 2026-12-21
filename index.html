@@ -6,40 +6,66 @@
 <title>Yi Sun, PhD — Chinese Medicine & Rehabilitation Physician | Medical Writer</title>
 <meta name="description" content="Yi Sun, PhD. Chief TCM physician in Yuyao, China. Integrative orthopaedic rehabilitation, chronic pain, gout. Medical writer for clinics and publishers.">
 <style>
-  :root{--ink:#22201c;--muted:#6b675f;--accent:#8c5a2b;--bg:#faf7f2;--card:#fff;--line:#e7dfd2}
+  :root{--ink:#26221c;--muted:#716a5e;--accent:#8c5a2b;--accent2:#b07d45;--bg:#f7f2ea;--card:#fffdf9;--line:#e8ddcb}
   *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
-  .wrap{max-width:760px;margin:0 auto;padding:56px 24px 72px}
-  .kicker{letter-spacing:.18em;text-transform:uppercase;font-size:12px;color:var(--accent);font-weight:700}
-  h1{font-size:42px;margin:10px 0 4px;line-height:1.15}
-  .sub{font-size:19px;color:var(--muted);margin:0 0 28px}
-  h2{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:40px 0 12px}
+  body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);line-height:1.7}
+  .hero{background:linear-gradient(150deg,#3a2c1e 0%,#5c4126 55%,#8c5a2b 100%);color:#f7efe2;padding:72px 24px 60px;text-align:center}
+  .hero .kicker{letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#e3c491;font-weight:700}
+  .hero h1{font-size:52px;margin:14px 0 6px;line-height:1.1;font-weight:700}
+  .hero .sub{font-size:19px;color:#ead9bd;margin:0}
+  .hero .rule{width:56px;height:3px;background:#e3c491;border-radius:2px;margin:26px auto 0}
+  .wrap{max-width:780px;margin:0 auto;padding:48px 24px 72px}
+  h2{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin:44px 0 14px;display:flex;align-items:center;gap:12px}
+  h2::after{content:"";flex:1;height:1px;background:var(--line)}
   p{margin:0 0 14px}
-  .tags{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}
-  .tag{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:14px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:12px 0}
-  .card h3{margin:0 0 6px;font-size:17px}
-  .card p{margin:0;color:var(--muted);font-size:15px}
+  .lead{font-size:17.5px}
+  .zh{color:var(--muted);font-size:15px;background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent2);border-radius:10px;padding:14px 18px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0 4px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 10px;text-align:center}
+  .stat b{display:block;font-size:26px;color:var(--accent);line-height:1.2}
+  .stat span{font-size:13px;color:var(--muted)}
+  .tags{display:flex;flex-wrap:wrap;gap:8px}
+  .tag{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 15px;font-size:14px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;transition:transform .15s ease,box-shadow .15s ease}
+  .card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(92,65,38,.12)}
+  .card h3{margin:0 0 6px;font-size:16.5px}
+  .card p{margin:0;color:var(--muted);font-size:14.5px}
+  .wide{grid-column:1/-1}
   a{color:var(--accent);text-decoration:none}
   a:hover{text-decoration:underline}
-  .zh{color:var(--muted);font-size:15px}
-  footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  .contact{background:linear-gradient(150deg,#3a2c1e,#5c4126);color:#f7efe2;border-radius:16px;padding:28px;text-align:center;margin-top:44px}
+  .contact h2{color:#e3c491;justify-content:center}
+  .contact h2::after{display:none}
+  .contact a{color:#f0d9ae;font-weight:600}
+  .contact p{margin:4px 0}
+  footer{margin-top:40px;text-align:center;color:var(--muted);font-size:13.5px}
+  @media(max-width:600px){.hero h1{font-size:38px}.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
-<div class="wrap">
+<header class="hero">
   <div class="kicker">Chinese Medicine · Rehabilitation · Medical Writing</div>
   <h1>Yi Sun, PhD</h1>
   <p class="sub">Chinese Medicine &amp; Rehabilitation Physician | Medical Writer</p>
+  <div class="rule"></div>
+</header>
 
-  <p>I am a chief physician of Traditional Chinese Medicine in Yuyao, Zhejiang, China,
-  where I lead an integrative rehabilitation department. For nearly twenty years my clinical
-  work has focused on conservative care of spinal disorders, neck, shoulder, back and leg pain,
+<div class="wrap">
+  <p class="lead">I am a chief physician of Traditional Chinese Medicine in Yuyao, Zhejiang, China,
+  where I lead an integrative rehabilitation department. For nearly twenty years my clinical work
+  has focused on conservative care of spinal disorders, neck, shoulder, back and leg pain,
   knee osteoarthritis, osteoporosis in older adults, and gout.</p>
   <p>I also write. I publish patient education and clinical popular-science articles almost daily
   in Chinese, and I write in English for clinics and publishers who want clear, evidence-aware
   content their patients actually read.</p>
   <p class="zh">孙益，中医博士、主任中医师，余姚市中医医院综合康复病区主任。从事中西医结合骨伤康复近二十年，专长脊柱疾病保守治疗、颈肩腰腿痛、膝骨关节炎、老年骨质疏松与痛风；同时从事医学科普与英文医学写作。</p>
+
+  <div class="stats">
+    <div class="stat"><b>~20 yrs</b><span>clinical practice</span></div>
+    <div class="stat"><b>210k+</b><span>readers following my column</span></div>
+    <div class="stat"><b>Daily</b><span>patient-education writing</span></div>
+  </div>
 
   <h2>Clinical focus</h2>
   <div class="tags">
@@ -53,32 +79,36 @@
   </div>
 
   <h2>Writing &amp; content services</h2>
-  <div class="card">
-    <h3>Patient education handouts</h3>
-    <p>One-page, clinic-branded handouts on the conditions your patients ask about most —
-    gout flares, frozen shoulder, knee osteoarthritis, desk-related neck pain, sports injuries.
-    Plain language, reviewed by a practising physician.</p>
-  </div>
-  <div class="card">
-    <h3>Blog, newsletter &amp; social content</h3>
-    <p>Steady, clinically sound content for acupuncture and TCM clinics that have the patients
-    but not the hours: articles, newsletters and short-form scripts, drafted for your review.</p>
-  </div>
-  <div class="card">
-    <h3>Medical writing &amp; review</h3>
-    <p>Popular-science articles and expert review of Chinese-medicine content for publishers,
-    with claims checked against sources before anything ships.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Patient education handouts</h3>
+      <p>One-page, clinic-branded handouts on the conditions your patients ask about most —
+      gout flares, frozen shoulder, knee osteoarthritis, desk-related neck pain, sports injuries.
+      Plain language, reviewed by a practising physician.</p>
+    </div>
+    <div class="card">
+      <h3>Blog, newsletter &amp; social</h3>
+      <p>Steady, clinically sound content for acupuncture and TCM clinics that have the patients
+      but not the hours: articles, newsletters and short-form scripts, drafted for your review.</p>
+    </div>
+    <div class="card wide">
+      <h3>Medical writing &amp; review</h3>
+      <p>Popular-science articles and expert review of Chinese-medicine content for publishers,
+      with every claim checked against sources before anything ships.</p>
+    </div>
   </div>
 
   <h2>Open work</h2>
-  <div class="card">
-    <h3><a href="https://github.com/sunyi19832001-cyber/sunyi-agent-skills">sunyi-agent-skills</a></h3>
-    <p>Agent skills distilled from my daily clinical and writing workflow — publishing,
-    case records, verification and memory curation.</p>
-  </div>
-  <div class="card">
-    <h3><a href="https://github.com/sunyi19832001-cyber/TCM-Clinical-Research-Skills">TCM-Clinical-Research-Skills</a></h3>
-    <p>Tools and skills for TCM clinical research.</p>
+  <div class="grid">
+    <div class="card">
+      <h3><a href="https://github.com/sunyi19832001-cyber/sunyi-agent-skills">sunyi-agent-skills</a></h3>
+      <p>Agent skills distilled from my daily clinical and writing workflow — publishing,
+      case records, verification and memory curation.</p>
+    </div>
+    <div class="card">
+      <h3><a href="https://github.com/sunyi19832001-cyber/TCM-Clinical-Research-Skills">TCM-Clinical-Research-Skills</a></h3>
+      <p>Tools and skills for TCM clinical research.</p>
+    </div>
   </div>
 
   <h2>Credentials</h2>
@@ -86,9 +116,11 @@
   Zhejiang young and middle-aged clinical TCM master studio lead; participant in the national
   TCM clinical talent programme. ORCID: <a href="https://orcid.org/0000-0001-7132-3526">0000-0001-7132-3526</a>.</p>
 
-  <h2>Contact</h2>
-  <p>Email: <a href="mailto:sunyi19832001@gmail.com">sunyi19832001@gmail.com</a><br>
-  GitHub: <a href="https://github.com/sunyi19832001-cyber">github.com/sunyi19832001-cyber</a></p>
+  <div class="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:sunyi19832001@gmail.com">sunyi19832001@gmail.com</a></p>
+    <p><a href="https://github.com/sunyi19832001-cyber">github.com/sunyi19832001-cyber</a></p>
+  </div>
 
   <footer>Yi Sun · Yuyao, Zhejiang, China · 孙益医生</footer>
 </div>
